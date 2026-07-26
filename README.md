@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🐱🐶 Cat vs Dog Classifier
 
 A deep learning project that classifies images as either **Cat** or **Dog** using **TensorFlow/Keras** and **Transfer Learning (MobileNetV2)**.
@@ -167,3 +168,6 @@ This project is licensed under the MIT License.
 AI & Machine Learning Engineering Student
 
 If you found this project useful, don't forget to ⭐ the repository!
+=======
+# cat-vs-dog-classifier
+>>>>>>> 766072e31ad030b28eb81fe31182b1cbfdad0908
